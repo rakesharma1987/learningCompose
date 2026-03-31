@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">upSkillCompose</string>
+    <string name="title_activity_form">FormActivity</string>
+    <string name="title_activity_second">SecondActivity</string>
+    <string name="title_activity_user_list">UserListActivity</string>
+    <string name="title_activity_product">ProductActivity</string>
+    <string name="title_activity_home">HomeActivity</string>
+</resources>
